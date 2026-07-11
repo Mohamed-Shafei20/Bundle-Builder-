@@ -1,0 +1,46 @@
+[
+  {
+    "productId": "wyze-sense-motion",
+    "name": "Wyze Sense Motion Sensor",
+    "price": 59.98,
+    "quantity": 2,
+    "categoryId": "sensors"
+  },
+  {
+    "productId": "wyze-sense-hub",
+    "name": "Wyze Sense Hub (Required)",
+    "price": 0,
+    "quantity": 1,
+    "categoryId": "sensors"
+  },
+  {
+    "productId": "wyze-microsd-card-256gb",
+    "name": "Wyze MicroSD Card (256GB)",
+    "price": 41.96,
+    "quantity": 2,
+    "categoryId": "accessories"
+  },
+  {
+    "productId": "cam-unlimited",
+    "name": "Cam Unlimited",
+    "price": 9.99,
+    "quantity": 1,
+    "categoryId": "plans"
+  },
+  {
+    "productId": "wyze-cam-pan-v3",
+    "name": "Wyze Cam Pan v3",
+    "price": 34.98,
+    "quantity": 1,
+    "variant": "White",
+    "categoryId": "cameras"
+  },
+  {
+    "productId": "wyze-cam-v4",
+    "name": "Wyze Cam v4",
+    "price": 27.98,
+    "quantity": 2,
+    "variant": "White",
+    "categoryId": "cameras"
+  }
+]
